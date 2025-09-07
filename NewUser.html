@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Sign Up</title>
+    <style>
+        * { text-align: center; margin: 10px; background-color:whitesmoke}
+        h1 { background-color: yellow; padding: 10px; }
+        input, button { padding: 8px; } 
+        a{text-decoration:none};
+    </style>
+</head> 
+<body>
+    <h1>Sign Up</h1>
+    <form action="AddUserDetails" method="post">
+        <input type="text" name="u" placeholder="Username" required><br>
+        <input type="password" name="p" placeholder="Password" required><br>
+        <input type="password" name="c" placeholder="Confirm Password" required><br>
+        <button type="submit">Register</button>
+        <a href="index.html">Login</a>
+    </form>
+</body>
+</html>
